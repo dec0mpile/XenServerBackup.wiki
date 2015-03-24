@@ -1,0 +1,1 @@
+1. Add the use of compression to limit transfer time and size of backups for .XVA files.
