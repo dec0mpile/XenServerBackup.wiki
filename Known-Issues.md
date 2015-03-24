@@ -1,0 +1,1 @@
+1. The script fails if there is a space in the VM name
